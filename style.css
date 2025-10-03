@@ -1,0 +1,28 @@
+﻿body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #70c5ce;
+  font-family: Arial, sans-serif;
+}
+#menu {
+  position: absolute;
+  text-align: center;
+}
+#gameCanvas {
+  border: 2px solid #333;
+  display: none;
+}
+#score {
+  position: absolute;
+  top: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  display: none;
+}
+button {
+  font-size: 20px;
+  padding: 10px 20px;
+}
